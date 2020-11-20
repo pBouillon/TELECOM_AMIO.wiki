@@ -2,19 +2,13 @@ Welcome to the project's wiki
 
 You may find a comprehensive documentation on the following subjects.
 
----
-
 ## User's guide
-
----
 
 ## Features
 
 ### Core features
 
 ### Additional features
-
----
 
 ## Project structure
 
@@ -29,8 +23,6 @@ You may find a comprehensive documentation on the following subjects.
 #### Notification
 
 #### Persistence
-
----
 
 ## Others
 
