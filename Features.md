@@ -1,0 +1,25 @@
+Several features has been implemented, both the ones needed but also some more:
+
+## Required
+
+✅ List of all the active motes  
+✅ Specific display for the lightened motes  
+✅ Send a notification when a light has been turned on during the evening  
+✅ Send a notification when a light has been turned on during the week's night  
+✅ Send a notification when a light has been turned on during the week-end's
+night  
+✅ Modify the mail address and the timespans in the preferences menu  
+
+## Additional
+
+✅ Automatic alerts by email using an SMTP server  
+✅ Configuration of the IoTLab settings in the preferences menu  
+✅ Possibility to toggle the alerting by email  
+
+## Others
+
+✅ Unit tests  
+✅ Continuous Integration pipeline using [GitHub actions](https://github.com/pBouillon/TELECOM_AMIO/actions)  
+✅ Code quality checks using [CodeFactor](https://www.codefactor.io/)  
+✅ Advanced programming concepts (Rule engine, etc.)  
+✅ Clean architecture principles  
