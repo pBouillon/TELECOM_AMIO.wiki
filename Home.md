@@ -4,30 +4,12 @@ You may find a comprehensive documentation on the following subjects.
 
 ## User's guide
 
-## Features
-
-### Core features
-
-### Additional features
+[](./User-guide)
 
 ## Project structure
 
-### Overview
+[](./Project-structure)
 
-### Detailed description
+## Development processes
 
-#### IoTLab
-
-#### Polling
-
-#### Notification
-
-#### Persistence
-
-## Others
-
-### Development processes
-
-### Difficulties
-
-### Planned features
+[](./Development-process)
