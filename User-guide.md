@@ -78,6 +78,23 @@ format as the one you would normally receive. Using this option, you can
 verify that your SMTP credentials are valid and see a preview of the
 notification.
 
+#### Time spans settings
+
+Alerts and notifications are triggered according to several rules such as the
+current time.
+
+In order to set your own time spans to customize the application's activity
+during specific periods of the day, you can specify the beginning and the end
+of each of those time spans in the sub-menu "Time span configuration":
+
+<div style="text-align:center">
+    <img src="./assets/images/app-settings-timespans.png" width="200px"/>
+</div>
+
+You can then freely chose the duration and the period of time handled by the
+alerts to categorize when it should be considered that an event is occurring int
+the evening or in the night.
+
 #### API Settings
 
 In the "Web API" section, you can specify two main fields.
