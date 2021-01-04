@@ -12,7 +12,9 @@ The app is made of two main screens:
 Content:
 
 - [Main view](#Main-view)
-  - [Renaming a mote](#Renaming-a-mote)
+  - [Overview](#Overview)
+  - [Mote history](#Mote history)
+  - [Rename a mote](#Renaming-a-mote)
   - [Sending an email](#Sending-an-email)
 - [Settings](#Settings)
   - [Notifications settings](#Notifications-settings)
@@ -23,6 +25,8 @@ Content:
 ---
 
 ### Main view
+
+#### Overview
 
 When launching the app, you will have a list of all the sensors that are
 responding through the IoTLab API and the values they are measuring.
@@ -42,7 +46,19 @@ light bulb icon will appeared lightened.
 
 > Note: The names are displayed alphabetically
 
-#### Renaming a mote
+#### Mote history
+
+When clicking on a mote, you can see its history and the data it has retrieved
+about the brightness:
+
+<div style="text-align:center">
+    <img src="./assets/images/app-mote-graph.png" width="200px"/>
+</div>
+
+> On the Y axis is the brightness retrieved, in lux; and on the X axis is the
+> hour on which it has been retrieved
+
+#### Rename a mote
 
 You may want to rename a mote to a more friendly name. This is possible by
 clicking on the mote in the list.
