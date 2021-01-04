@@ -19,7 +19,7 @@ night
 ✅ Connection issues are gracefully handled  
   (a toast is displayed asking for the user to check its connection and the error is logged)  
 ✅ Sensors can be renamed by the user  
-✅ The application displayed is also adapted to the landscape view
+✅ The application display is also adapted to the landscape view
 
 ## Others
 
