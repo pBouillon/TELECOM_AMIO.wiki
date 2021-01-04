@@ -27,6 +27,28 @@ Several information are displayed here such as:
 Given a predefined threshold, if the luminosity measured is high enough, the
 light bulb icon will appeared lightened.
 
+> Note: The names are displayed alphabetically
+
+##### Rename a mote
+
+You may want to rename a mote to a more friendly name. This is possible by
+clicking on the mote in the list.
+
+A new panel will be opened in which you can freely specify a name that suits
+you more:
+
+<div style="text-align:center">
+    <img src="./assets/images/renamed-mote-menu.png" width="200px"/>
+</div>
+
+After confirming your input, you can go back to the list and see how the labels
+have changed. The new name will be displayed and their original name will still
+be visible as a small label next to it:
+
+<div style="text-align:center">
+    <img src="./assets/images/renamed-mote.png" width="200px"/>
+</div>
+
 #### Sending an email
 
 Using the email button in the bottom right corner, a default templated message
