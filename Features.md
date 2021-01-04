@@ -9,6 +9,7 @@ Several features has been implemented, both the ones needed but also some more:
 ✅ Send a notification when a light has been turned on during the week-end's
 night  
 ✅ Modify the mail address and the time spans in the preferences menu  
+✅ Add a visual representation of the mote's values over time
 
 ## Additional
 
