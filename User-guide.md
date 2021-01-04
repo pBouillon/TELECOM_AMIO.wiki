@@ -13,7 +13,7 @@ Content:
 
 - [Main view](#Main-view)
   - [Overview](#Overview)
-  - [Mote history](#Mote history)
+  - [Mote history](#Mote-history)
   - [Rename a mote](#Renaming-a-mote)
   - [Sending an email](#Sending-an-email)
 - [Settings](#Settings)
