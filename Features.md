@@ -18,6 +18,7 @@ night
 ✅ Full translation of the application in French  
 ✅ Connection issues are gracefully handled  
   (a toast is displayed asking for the user to check its connection and the error is logged)  
+✅ Sensors can be renamed by the user
 
 ## Others
 
