@@ -16,6 +16,8 @@ night
 ✅ Configuration of the IoTLab settings in the preferences menu  
 ✅ Possibility to toggle the alerting by email  
 ✅ Full translation of the application in French  
+✅ Connection issues are gracefully handled  
+  (a toast is displayed asking for the user to check its connection and the error is logged)  
 
 ## Others
 
