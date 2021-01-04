@@ -13,6 +13,7 @@ night
 
 ## Additional
 
+✅ Add a custom app icon  
 ✅ Automatic alerts by email using an SMTP server  
 ✅ Configuration of the IoTLab settings in the preferences menu  
 ✅ Possibility to toggle the alerting by email  
@@ -20,7 +21,7 @@ night
 ✅ Connection issues are gracefully handled  
   (a toast is displayed asking for the user to check its connection and the error is logged)  
 ✅ Sensors can be renamed by the user  
-✅ The application display is also adapted to the landscape view
+✅ The application display is also adapted to the landscape view  
 
 ## Others
 
