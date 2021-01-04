@@ -7,9 +7,22 @@ The app is made of two main screens:
 - **The settings panel** in which you will be free to specify various options
   regarding the app
 
-### Main view
+---
 
-#### Overview
+Content:
+
+- [Main view](#Main-view)
+  - [Renaming a mote](#Renaming-a-mote)
+  - [Sending an email](#Sending-an-email)
+- [Settings](#Settings)
+  - [Notifications settings](#Notifications-settings)
+  - [Time spans settings](#Time-spans-settings)
+  - [API Settings](#API-Settings)
+- [Notifications](#Notifications)
+
+---
+
+### Main view
 
 When launching the app, you will have a list of all the sensors that are
 responding through the IoTLab API and the values they are measuring.
@@ -29,7 +42,7 @@ light bulb icon will appeared lightened.
 
 > Note: The names are displayed alphabetically
 
-##### Rename a mote
+#### Renaming a mote
 
 You may want to rename a mote to a more friendly name. This is possible by
 clicking on the mote in the list.
