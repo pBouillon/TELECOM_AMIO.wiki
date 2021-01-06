@@ -8,8 +8,7 @@ Several features has been implemented, both the ones needed but also some more:
 ✅ Send a notification when a light has been turned on during the week's night  
 ✅ Send a notification when a light has been turned on during the week-end's
 night  
-✅ Modify the mail address and the time spans in the preferences menu  
-✅ Add a visual representation of the mote's values over time
+✅ Modify the mail address and the time spans in the preferences menu
 
 ## Additional
 
@@ -21,7 +20,8 @@ night
 ✅ Connection issues are gracefully handled  
   (a toast is displayed asking for the user to check its connection and the error is logged)  
 ✅ Sensors can be renamed by the user  
-✅ The application display is also adapted to the landscape view  
+✅ The application display is also adapted to the landscape view    
+✅ Add a visual representation of the mote's values over time
 
 ## Others
 
